@@ -6,12 +6,12 @@ Research notes, reproducible tests and partial formalizations. All work here is 
 
 | Problem | Result | Status |
 | --- | --- | --- |
-| [982 · Distinct distances](erdos/982/README.md) | Finite stability for convex polygons on equally spaced rays | [PARTIAL](https://erdosproblemaday.com/submission/bilfa7) on original note · [Stronger bounds and counterexamples to coefficient 1/2](erdos/982/Stability.md) pending review |
+| [982 · Distinct distances](erdos/982/README.md) | Finite stability for convex polygons on equally spaced rays | [PARTIAL](https://erdosproblemaday.com/submission/bilfa7) on original note · [Stronger bounds and counterexamples to coefficient 1/2](erdos/982/Stability.md) pending review · [Asymptotic coefficient 1/2](erdos/982/Asymptotic.md) proposed |
 
 The submission concerns a restricted class of polygons. Neither a full solution nor independent confirmation of novelty is claimed.
 
 ## Reproduction
 
-In the [982 directory](erdos/982), run `python3 stability.py` for the addendum and `python3 check.py` with assertions enabled and `lean Counts.lean` using Lean 4.19.0. The Python experiments are numerical. Lean checks four auxiliary lemmas. The manuscript contains the mathematical proof.
+In the [982 directory](erdos/982), run `python3 asymptotic.py` for Note III, `python3 stability.py` for the addendum and `python3 check.py` with assertions enabled and `lean Counts.lean` using Lean 4.19.0. The Python experiments are numerical. Lean checks four auxiliary lemmas. The manuscript contains the mathematical proof.
 
 [Research log](RESEARCH.md) · [AI disclosure](erdos/982/AI.txt)
