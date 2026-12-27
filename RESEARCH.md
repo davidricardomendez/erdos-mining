@@ -11,4 +11,10 @@ Next steps include formalizing the count of midpoint indices modulo n and determ
 
 ### Follow-up on the coefficient
 
-[Addendum](erdos/982/Stability.md) and [checks](erdos/982/stability.py). A fixed-pin gap estimate and partial recovery of the tail give 3/10 uniformly and 9/25 for odd order. A two-radius family rules out 1/2 as a uniform finite coefficient. Independent review pending. The asymptotic question remains open here.
+[Addendum](erdos/982/Stability.md) and [checks](erdos/982/stability.py). A fixed-pin gap estimate and partial recovery of the tail give 3/10 uniformly and 9/25 for odd order. A two-radius family rules out 1/2 as a uniform finite coefficient. Independent review pending. The finite examples alone leave the limit undecided.
+
+### Asymptotic question · candidate proof
+
+[Note III](erdos/982/Asymptotic.md) proposes that the optimal coefficient at order n tends to 1/2 for both parities. The core estimate bounds the difference between the split count and the actual distance sum by O(n^(7/4) log(n)^(1/4)). The small-d argument separately uses Note I. The result is specific to the radial grid.
+
+[Checks](erdos/982/asymptotic.py) passed on 13,660 constructed local equalities, 301 midpoint counts and 30,000 mixed differences. These are internal checks only. Review priorities are the uniform expansion for growing step gaps, the lifted indexing of opposite targets and the treatment of sparse exceptions. The exact finite optimal coefficient remains unknown here.
