@@ -7,8 +7,9 @@ Research notes, reproducible tests and partial formalizations. All work here is 
 | Problem | Result | Status |
 | --- | --- | --- |
 | [982 · Distinct distances](erdos/982/README.md) | Finite stability for convex polygons on equally spaced rays | [PARTIAL](https://erdosproblemaday.com/submission/bilfa7) on original note (second reading underway) · [Stronger bounds and counterexamples to coefficient 1/2](erdos/982/Stability.md) received for review · [Asymptotic coefficient 1/2](erdos/982/Asymptotic.md) received for review |
+| [1120 · Polynomial lemniscates](erdos/1120/README.md) | Simultaneous quartic modulus bound, sharp for 0 ≤ r ≤ 2/5 | Proposed refinement · [exact rational checks](erdos/1120/verify.py) · external review pending |
 
-The submission concerns a restricted class of polygons. Neither a full solution nor independent confirmation of novelty is claimed.
+The #982 submission concerns a restricted class of polygons. Neither a full solution nor independent confirmation of novelty is claimed.
 
 ## Reproduction
 
