@@ -1,0 +1,1 @@
+OpenAI ChatGPT (Codex, GPT-6 family, exact build unavailable) and AI subagents developed the proof, searched prior work, reviewed the argument, ran Python tests and checked four auxiliary lemmas in Lean 4.19.0. I requested and directed the investigation. No independent human proof check or full formalization is claimed.
