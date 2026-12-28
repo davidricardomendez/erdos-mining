@@ -1,6 +1,8 @@
 # A finite stability bound for Erdős problem 982 on equally spaced rays
 
-Candidate partial result for review · 27 December 2026
+Partial result · 27 December 2026
+
+[Erdős Problem a Day](https://erdosproblemaday.com/submission/bilfa7) marked this restricted theorem VERIFIED after a second reading. See the [research log](../../RESEARCH.md) for the separate assessments of the addenda.
 
 ## Statement
 
