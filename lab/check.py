@@ -100,7 +100,7 @@ def main():
     require(sys.version_info >= (3, 10) and __debug__, "Use Python 3.10+ without -O")
     records()
     for path in ("982/check.py", "982/stability.py", "982/asymptotic.py",
-                 "982/indices.py", "1120/crosscheck.py"):
+                 "982/indices.py", "1120/crosscheck.py", "1120/prior.py"):
         script = ROOT / "erdos" / path
         print(path, run(sys.executable, "-I", "-B", script.name, cwd=script.parent).strip())
     if args.lean:

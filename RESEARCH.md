@@ -44,3 +44,15 @@ The four original Python programs reproduced their reported results. Added a sec
 Base [44331d7](https://github.com/davidricardomendez/erdos-mining/tree/44331d7a12e2c18f07fee4ce309b8c4840e31407). ChatGPT/Codex, informed maintenance review with prior exposure to the manuscripts, audit and AI verdicts. Adopted a [short brief and two worked tests](lab/method.md#frame-the-authorized-task). A reviewer previously risked seeing verdicts in the startup reading. Record the first attempt before that reading.
 
 For two radii and direction subsets of {1, −1}, nine of sixteen ordered pairs pass pointwise existence and only seven have a common direction. This tests logic alone. For 982-II the upper bound 2499 suffices to refute the uniform claim without an exact count. Rejecting the limit on that evidence would also be an error. For III the sparse estimate still needs independent reconstruction. These controls test the instructions and arithmetic. They confer no new proof or priority status. Claim register, queue and R01 reservation unchanged.
+
+## 29 December 2026 · R01 · Limited originality of the quartic profile
+
+Base [d24834c](https://github.com/davidricardomendez/erdos-mining/tree/d24834cae7982f629098e98ea5c6ffecac561a86), continuing `4ed9e56` on the reserved branch. Role: literature reviewer and challenger, Claude Opus 5.6, two sessions. Informed review, with prior exposure to our proof and the A01 audit.
+
+**Disposition.** Closed at an implication. [1120-I](erdos/1120/README.md) is kept as an alternative proof of limited originality. Its inner bound without the safety requirement is a short corollary of [Přibil's](https://doi.org/10.5281/zenodo.24794066) Lemmas 3 and 5, on the longer interval up to 1/2. His Lemma 4 covers our outer annulus case. The joint profile follows from Soriano's estimates of 21 December with extra scalar and box checks. Neither states it. We retain the explicit statement and the mixed-case selection without box enumeration. Theorem and proof text are unchanged.
+
+**Evidence.** [Comparison](erdos/1120/Prior.md) and [exact program](erdos/1120/prior.py), now part of the lab check: six polynomial comparisons, 240 rational boxes, a negative control and an exact quartic that Přibil's lemmas do not cover. The director reports that ChatGPT reproduced the comparisons and boxes separately.
+
+**Strongest objection and correction.** The first draft relied on citations of Přibil and wrongly credited separate convexity in the outer case to us. Reading the proofs corrected this. His lemmas alone do not give a safe direction with the inner envelope in every case, so the full implication still rests on Soriano's identities, rederived by the same reviewer. His box certificates were not rerun with our envelope. No human review, submission or contact.
+
+**Next.** R02, beginning with the same test inside earlier proofs. Preferred to R03 and R04 for the reasons in [STATE](STATE.md). Correcting issue 94 is held for the director as R05. The A02 changes to AGENTS and the method are merged unchanged.

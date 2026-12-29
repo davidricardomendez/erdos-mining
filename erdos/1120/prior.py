@@ -1,4 +1,4 @@
-"""Exact checks for the derivation of 1120-I from Soriano's estimates (Prior.md)."""
+"""Exact checks for the comparison of 1120-I with Přibil and Soriano (Prior.md)."""
 from fractions import Fraction as Q
 from math import comb, isqrt
 
@@ -121,8 +121,49 @@ def boxes():
     print("boxes", dict(sorted(count.items())), "depth", depth, "largest endpoint modulus", radius)
 
 
+def pribil():
+    """What Přibil's Lemmas 2 to 5 give for the profile, and a quartic they miss."""
+    # Beyond the chosen root the balanced bound is r(1+r)(1+r^2). Then
+    # 1-r^4-r(1+r)(1+r^2) = (1-2r)(1+r)(1+r^2), nonnegative exactly up to 1/2.
+    gap = add(INNER, mul([Q(0), ONE], CUBE), -1)
+    assert gap == mul([ONE, Q(-2)], CUBE)
+    # Under his (2) the later part is at most r. Compare r with both envelopes.
+    assert add(OUTER, [Q(0), ONE], -1) == mul([ONE, -ONE], INNER) and 1-CUT**4 > CUT
+    # All moduli at least 3/4 satisfy (2).
+    assert (1-Q(3, 4))*(1+1)*(1+1) == 1
+
+    # f = (z+1/10)^2 (z-v)(z-conj v), v = (5+12i)/13.
+    roots = [(Q(-1, 10), Q(0))]*2 + [(Q(5, 13), Q(12, 13)), (Q(5, 13), Q(-12, 13))]
+    size = [Q(1, 10), Q(1, 10), ONE, ONE]
+    assert all(x*x+y*y == r*r for (x, y), r in zip(roots, size))
+    unit = [(x/r, y/r) for (x, y), r in zip(roots, size)]
+    applies, admissible = [], 0
+    for a in range(4):
+        cos = [unit[a][0]*u[0]+unit[a][1]*u[1] for u in unit]
+        for c in range(4):
+            if c == a:
+                continue
+            b, d = [i for i in range(4) if i not in (a, c)]
+            if cos[b]+cos[d] >= 0:
+                admissible += 1
+                left = (1-size[a])*(1+size[c])*(1+max(size[b], size[d]))
+                assert left > 1
+                applies.append((a, left))
+    assert admissible and {a for a, _ in applies} == {0, 1}    # only the root -1/10
+    jensen = ONE                                               # Lemma 2(b) with s = 1
+    for r in size:
+        jensen *= 1+r
+    end = ONE                                                  # |f(-1)|^2
+    for x, y in roots:
+        end *= (-1-x)**2+y*y
+    assert jensen > 1 and end > 1
+    print("balanced direction: 1-r^4 up to 1/2. Missed quartic: least (2) value",
+          min(v for _, v in applies), "Lemma 2(b)", jensen, "|f(-1)|^2", end)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O")
+    pribil()
     scalar()
     boxes()
