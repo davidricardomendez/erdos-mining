@@ -6,7 +6,7 @@ David Ricardo Méndez · 27 December 2026 · AI-assisted research note
 
 Let $f(z)=\prod_{j=1}^4(z-a_j)$, where $|a_j|\le1$. Call a unit vector $u$ safe if $|f(ru)|\le1$ throughout $0\le r\le1$.
 
-**Theorem.** There is a single unit vector $u$ such that
+**Proposed theorem.** There is a single unit vector $u$ such that
 
 $$
 |f(ru)|\le 1-r^4+r^5\quad(0\le r\le1),\qquad
@@ -21,7 +21,7 @@ $$
 
 Indeed the safe directions form a compact set, and $z^4-1$ gives the reverse inequality by the reverse triangle inequality. The interval endpoint $2/5$ is a sufficient cutoff. Its optimality is unknown here.
 
-This refines the radial question associated with [Erdős #1120](https://www.erdosproblems.com/1120). [Pendyala](https://doi.org/10.2139/ssrn.6850818) reports radial access through degree three and a sextic obstruction. The [review of Soriano's Note III](https://erdosproblemaday.com/submission/y9x9nd) credits [Přibil](https://doi.org/10.5281/zenodo.24794066) with a computer-assisted quartic proof and describes Soriano's quintic argument. We claim no priority for quartic access. The proposed contribution is the simultaneous modulus estimate and its sharp inner consequence. The references to Přibil and Soriano rely on the review, and priority for the refinement remains unconfirmed. This leaves the general escape-length problem open.
+This refines the radial question associated with [Erdős #1120](https://www.erdosproblems.com/1120). [Pendyala](https://doi.org/10.2139/ssrn.6850818) reports radial access through degree three and a sextic obstruction. [Přibil's preprint](https://doi.org/10.5281/zenodo.24794066) announces a computer-assisted quartic proof. [Soriano, Note III, §§3–4](https://github.com/juankysoriano/erdos-1120-escape/blob/6d0a02d45f30904713ddb1bb8a03cc97d8e367df/paper/detour.tex) also treats quartics and uses the same root-direction AM–GM estimate and weighted projection identity used below. The [external AI assessment of Soriano](https://erdosproblemaday.com/submission/y9x9nd) concerns his work alone. We claim no priority for quartic access. The proposed contribution is the simultaneous modulus estimate and its sharp inner consequence. Priority for this refinement remains unconfirmed. See the [comparison and verification limits](../../lab/audit-2026-12-29.md). This leaves the general escape-length problem open.
 
 ## Proof
 
@@ -122,5 +122,7 @@ For each row divide the interval into the stated number of equal parts. On each 
 | $(1-x^4)^2-V$ | $[0,2/5]$ | 8 | 1 | 159969/390625 |
 
 For a polynomial $g$ of degree at most $d$, the coefficient of $t^j$ in $(1+t)^d g((a+bt)/(1+t))$ divided by $\binom dj$ is its $j$th Bernstein coefficient. Positivity gives $g>0$ on $[a,b)$ by taking $t\ge0$, and the last coefficient is $g(b)$. Run `python3 verify.py` in this directory to reproduce the table by rational interpolation at $t=0,\ldots,d$. The script uses only the Python standard library.
+
+The [second calculation](crosscheck.py) expands the polynomials directly in the power basis, checks their degrees and compares all six minima with the table and the interpolation program. Both calculations check only the scalar inequalities.
 
 **Disclosure.** OpenAI ChatGPT/Codex agents developed the argument, searched for counterexamples and prior work, wrote this note and ran the exact checks. A separate symbolic root count in SymPy found zero roots in each listed interval with a positive left endpoint value. These checks cover the polynomial inequalities. The surrounding proof has received internal AI review only. No human verification or formal proof in a theorem prover is claimed.

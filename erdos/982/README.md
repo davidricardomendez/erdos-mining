@@ -1,8 +1,8 @@
 # A finite stability bound for Erdős problem 982 on equally spaced rays
 
-Partial result · 27 December 2026
+Candidate partial result · 27 December 2026
 
-[Erdős Problem a Day](https://erdosproblemaday.com/submission/bilfa7) marked this restricted theorem VERIFIED after a second reading. See the [research log](../../RESEARCH.md) for the separate assessments of the addenda.
+[Erdős Problem a Day](https://erdosproblemaday.com/submission/bilfa7) assigned its AI verdict VERIFIED to the restricted theorem at `ec6afbe` after two readings. See the [research log](../../RESEARCH.md) for the separate assessments of the addenda.
 
 ## Statement
 

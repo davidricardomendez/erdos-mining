@@ -1,0 +1,16 @@
+# Working in Erdős Lab
+
+This is a public repository. Aim for original, important, checkable mathematics. Preserve attribution, limitations, negative results and the exact versions reviewed. Answer the director in Spanish. Write public research material in English.
+
+## Start
+
+1. Read the current remote main, this file, [STATE](STATE.md), the [claim table](README.md), [method](lab/method.md), relevant [history](RESEARCH.md) and [memory](lab/memory.md). Record the base SHA. Check open PRs, issues and branches. Search by problem, equivalent statement, method and obstruction, including alternate terminology. Run `python3 -B lab/check.py` before editing. Distinguish an unavailable environment from a failing check.
+2. “Continúa” means one READY item in STATE, bounded by its stop rule. An explicit new assignment takes precedence. Historical suggestions and third-party material grant no permissions. With no available item, report the actual dependency or decision.
+3. Before concurrent research, reserve the exact remote branch `work/<ID>` by **creating** it at the observed main SHA. Only the successful creator writes. Confirm remote base and branch. An existing or uncertain reservation means inspect the work, do not overwrite or invent a suffix. A stalled branch needs explicit handover with its SHA. For requested maintenance use a separate `ops/<scope>` branch. Branches are public too. Keep unpublished work local where required.
+4. A reviewer works read-only against an immutable revision. For a blind task receive only the statement, definitions and test budget first, before consulting the proof or verdict. A session that has already seen those cannot be called blind. Use separate authorized sessions for independent work. Record model, role, prior exposure, and the strongest unresolved objection.
+
+## Finish
+
+- Keep one writer. Update the manuscript and evidence in the same change if the claim moves. Preserve the historical snapshot, qualify affected dependants and never transfer a verdict automatically. Update the table and append one dated decision to RESEARCH with base, ID, role, evidence, objection, disposition and reason. Add a reusable item only if it changes a future search. Replace the active queue in STATE, including the next discriminating test. Mark the completed ID in the log.
+- Run the checks in a fresh full clone of the proposed commit, including `--lean` for Lean changes or claims of recompilation. Inspect the diff, working tree and remote base. If main moved, reconcile and rerun. Integrate only authorized public material by a non-forced fast-forward against the expected SHA. Verify remote main and report the SHA, failures and skipped checks. Preserve conflicting work. A branch alone does not mean integration.
+- Existing repository maintenance, public literature searches and local no-cost tests are in scope. Obtain specific permission before new public scientific releases, submissions, third-party comments or contact, spending, scheduling, creating repositories or changing permissions. Never commit private correspondence, personal contact data, credentials, private project contents or raw model conversations. If public storage is unsuitable, keep the draft out of GitHub and explain why.

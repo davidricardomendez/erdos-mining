@@ -1,6 +1,6 @@
 # III. The asymptotic coefficient on equally spaced rays
 
-27 December 2026 · Research note for #982, David Ricardo Méndez. Developed and checked with OpenAI ChatGPT. Candidate proof, pending independent review. This is a question about the restricted stability estimate in [I](README.md) and [II](Stability.md), not a solution of general Erdős #982.
+27 December 2026 · Research note for #982, David Ricardo Méndez. Developed and checked with OpenAI ChatGPT. Candidate proof. A separate [external AI reading](https://erdosproblemaday.com/submission/bilfa7) of `998059c` reported no gap. Human review and full formal verification remain outstanding. This is a question about the restricted stability estimate in [I](README.md) and [II](Stability.md), not a solution of general Erdős #982.
 
 Let $n\ge100$, $P_i=r_i(\cos(2\pi i/n),\sin(2\pi i/n))$, $1-0.45/n\le r_i\le1$, indices modulo $n$. All points are extreme. Let $S$ sum over pins the number of distinct positive distances to other vertices. Set $m=\lfloor n/2\rfloor$, $E=S-\binom n2$. Use one group of all indices for odd order, and the two parity groups for even order. In each group select a most frequent radius. Let $d$ be the total number of exceptions.
 

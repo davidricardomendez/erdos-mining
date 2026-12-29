@@ -1,6 +1,6 @@
 # Finite stability on a radial grid, II. Bounds on the coefficient
 
-27 December 2026 · Addendum to [the original note](README.md), submission bilfa7. AI-assisted research by David Ricardo Méndez using OpenAI ChatGPT. Candidate proof for independent review.
+27 December 2026 · Addendum to [the original note](README.md), submission bilfa7. AI-assisted research by David Ricardo Méndez using OpenAI ChatGPT. Candidate proof. A separate [external AI reading](https://erdosproblemaday.com/submission/bilfa7) of `7d60813` reported no gap. Human review and full formal verification remain outstanding.
 
 Keep precisely the hypotheses and notation of the original note. In particular $n\ge100$, all points are extreme, the angles are $2\pi i/n$, radii are in $[1-0.45/n,1]$, and $d$ counts exceptions to a modal radius (one mode per parity for even order). Let $E=\sum_i D_i-\binom n2$.
 
