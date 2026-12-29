@@ -38,3 +38,9 @@ Base [08fea00](https://github.com/davidricardomendez/erdos-mining/tree/08fea005e
 Retain all four candidate arguments. Separate external AI opinions, local exact computations and formal coverage. Correct the missing attribution to Soriano's quantitative intermediate steps. Prioritize a comparison of the quartic profile before any extension. Keep the two finite/asymptotic coefficient questions distinct. Preserve a single public record for reviewed material and sanitized failures. A second repository would currently split provenance without solving a demonstrated storage need.
 
 The four original Python programs reproduced their reported results. Added a second exact basis conversion and exhaustive small index tests. Lean 4.19.0 rebuilt the four arithmetic lemmas with only propext and Quot.sound across them. See the [entry point](lab/check.py). No new mathematical result, submission, contact or human review.
+
+## 29 December 2026 · A02 · Framing and review
+
+Base [44331d7](https://github.com/davidricardomendez/erdos-mining/tree/44331d7a12e2c18f07fee4ce309b8c4840e31407). ChatGPT/Codex, informed maintenance review with prior exposure to the manuscripts, audit and AI verdicts. Adopted a [short brief and two worked tests](lab/method.md#frame-the-authorized-task). A reviewer previously risked seeing verdicts in the startup reading. Record the first attempt before that reading.
+
+For two radii and direction subsets of {1, −1}, nine of sixteen ordered pairs pass pointwise existence and only seven have a common direction. This tests logic alone. For 982-II the upper bound 2499 suffices to refute the uniform claim without an exact count. Rejecting the limit on that evidence would also be an error. For III the sparse estimate still needs independent reconstruction. These controls test the instructions and arithmetic. They confer no new proof or priority status. Claim register, queue and R01 reservation unchanged.

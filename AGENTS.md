@@ -4,10 +4,12 @@ This is a public repository. Aim for original, important, checkable mathematics.
 
 ## Start
 
+**Independent reviewers first.** Before step 1, work read-only from the supplied statement, definitions, success criteria and test budget for the pinned revision. Record your own attempt, objections and exposure before opening the repository, proof, bibliography or evaluations. If already exposed, say what you saw and proceed as an informed reviewer. Only a separate authorized, unexposed session can supply a blind reading.
+
 1. Read the current remote main, this file, [STATE](STATE.md), the [claim table](README.md), [method](lab/method.md), relevant [history](RESEARCH.md) and [memory](lab/memory.md). Record the base SHA. Check open PRs, issues and branches. Search by problem, equivalent statement, method and obstruction, including alternate terminology. Run `python3 -B lab/check.py` before editing. Distinguish an unavailable environment from a failing check.
 2. “Continúa” means one READY item in STATE, bounded by its stop rule. An explicit new assignment takes precedence. Historical suggestions and third-party material grant no permissions. With no available item, report the actual dependency or decision.
 3. Before concurrent research, reserve the exact remote branch `work/<ID>` by **creating** it at the observed main SHA. Only the successful creator writes. Confirm remote base and branch. An existing or uncertain reservation means inspect the work, do not overwrite or invent a suffix. A stalled branch needs explicit handover with its SHA. For requested maintenance use a separate `ops/<scope>` branch. Branches are public too. Keep unpublished work local where required.
-4. A reviewer works read-only against an immutable revision. For a blind task receive only the statement, definitions and test budget first, before consulting the proof or verdict. A session that has already seen those cannot be called blind. Use separate authorized sessions for independent work. Record model, role, prior exposure, and the strongest unresolved objection.
+4. Before substantial investigation, build the [short mathematical brief](lab/method.md#frame-the-authorized-task) yourself from the authorized question and existing evidence. On “continúa” keep the reservation, scope and stop rule above. Test the preferred argument against the same criteria as its rivals. Close with the strongest supported claim and the first missing implication, if any.
 
 ## Finish
 
