@@ -2,7 +2,7 @@
 
 [Evidence register](README.md) · [Last decision](RESEARCH.md) · [Audit](lab/audit-2026-12-29.md) · [Closed comparison R01](erdos/1120/Prior.md)
 
-Only READY is active. The Git branch is the reservation. No external action is scheduled or authorized.
+Only READY is active. The Git branch is the reservation. No external action is scheduled or authorized. No reservation is pending. The remote branches `work/R01` and `ops/research-brief` are fully contained in main, closed, and can be deleted.
 
 | ID | Status | Target | Question and stopping rule |
 | --- | --- | --- | --- |
