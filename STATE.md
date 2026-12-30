@@ -1,4 +1,4 @@
-# Current work · 2026-12-29
+# Current work · 2026-12-30
 
 [Evidence register](README.md) · [Last decision](RESEARCH.md) · [Audit](lab/audit-2026-12-29.md) · [Closed comparison R01](erdos/1120/Prior.md)
 
@@ -9,7 +9,6 @@ Only READY is active. The Git branch is the reservation. No external action is s
 | R02 | READY | 982-III | In one session, is the limit 1/2 of the optimal coefficient already implied by earlier work, and if not, does the collision argument hold? First test the implication as below. Only if it fails, reconstruct the error uniform in h, both graph lifts and the sparse case. Stop at an earlier implication, a counterexample, a missing implication or an explicit bound with its range. |
 | R03 | WAIT | 982-I | If the common counting dependency remains valuable after R02, formalize the cyclic midpoint multiplicity including the even antipode. Stop with a checked interface to the split count or an isolated obstruction. |
 | R04 | WAIT | portfolio | At the next selection review, contrast one ambitious transfer with one neglected partial problem and the best remaining internal question. Stop with a justified choice or a documented reason to pass. |
-| R05 | HOLD | 1120-I | Should [Plasma issue 94](https://github.com/plasma-ai/erdos/issues/94) be corrected or withdrawn in view of [R01](erdos/1120/Prior.md)? It still carries the earlier wording. Needs the director's authorization and approved text. |
 
 ## Brief for R02 · not started
 

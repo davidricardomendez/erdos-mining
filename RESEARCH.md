@@ -56,3 +56,9 @@ Base [d24834c](https://github.com/davidricardomendez/erdos-mining/tree/d24834cae
 **Strongest objection and correction.** The first draft relied on citations of Přibil and wrongly credited separate convexity in the outer case to us. Reading the proofs corrected this. His lemmas alone do not give a safe direction with the inner envelope in every case, so the full implication still rests on Soriano's identities, rederived by the same reviewer. His box certificates were not rerun with our envelope. No human review, submission or contact.
 
 **Next.** R02, beginning with the same test inside earlier proofs. Preferred to R03 and R04 for the reasons in [STATE](STATE.md). Correcting issue 94 is held for the director as R05. The A02 changes to AGENTS and the method are merged unchanged.
+
+## 30 December 2026 · R05 · Withdrawal of the E1120 source proposal
+
+Base [523a595](https://github.com/davidricardomendez/erdos-mining/tree/523a5955869c0b007df3514b5440c17df86ba5e9). ChatGPT/Codex, informed maintenance with prior exposure to the R01 comparison; no new mathematical review. With the director's explicit authorization, published the [correction and withdrawal](https://github.com/plasma-ai/erdos/issues/94#issuecomment-8204122414) under the author's account and closed Plasma issue 94 as not planned.
+
+**Evidence and disposition.** R01 showed that the inner bound without safety to the circle follows from Přibil's Lemmas 3 and 5 on the longer interval up to 1/2, and that both bounds on one safe ray follow from Soriano's estimates with additional scalar and box checks. The joint statement was not found verbatim in either source, but this does not support a separate partial claim. The author therefore withdrew the proposal; the note remains an alternative mixed-case argument avoiding box enumeration. No new claim on escape length, no human expert review, and no change to the theorem or proof. R05 is closed; R02 remains unstarted.
